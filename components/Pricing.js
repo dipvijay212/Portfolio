@@ -95,7 +95,7 @@ export default function Pricing() {
                 <span className="text-xs text-muted-text font-medium block h-8">{tier.target}</span>
                 <div className="mt-4 flex items-baseline gap-1">
                   <span className="text-xs text-secondary-text font-semibold">Starting From</span>
-                  <span className="text-3xl font-extrabold text-white font-heading">{tier.price}</span>
+                  <span className="text-3xl font-extrabold text-primary-text font-heading">{tier.price}</span>
                 </div>
               </div>
 
